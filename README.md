@@ -72,7 +72,7 @@ Key Findings:
 
 The findings indicate a concentration of catalogue records among a relatively small number of facilities.
 
-![discovery facility contribution](images/facility_contribution.png)
+![discovery facility contribution](images/facility_contibution.png)
 
 
 ![discovery method composition](images/method_composition.png)
@@ -115,7 +115,7 @@ Key Findings:
 
 These percentages describe records with available mass measurements, not the complete population of planets discovered through each methods. Differences in measurement availability may influence the observed distributions.
 
-![planet mass-range distribution](mass-range_distributions.png)
+![planet mass-range distribution](mass-range_distribution.png)
 
 
 Research Question 5: Is host star brightness or distance associated with discovery methods?
