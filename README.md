@@ -37,7 +37,23 @@ Important data considerations:
 
              RESEARCH QUESTIONS AND ANALYTICAL APPROACH:
    
-Research Question 1:
+Research Question 1: How has the distribution of exoplanet discovery methods changed over time?
+
+Approach:
+
+Annual discovery method counts and percentages were calculated and compared over time. Annual percentages were used to account for differences in the total number of catalogue records across years. Broader time periods were also examined to summarize changes in method representation.
+
+Key Findings:
+
+* Radial Velocity dominated the recorded discoveries during the earlier years of the dataset.
+* Transit discoveries began appearing in the catalogue in 2002 and became increasingly prominent during the following years.
+* 2010 was the first recorded year in which Transit overtook Radial Velocity in annual representation.
+* Transit accounted for approximately 83.34% of records during 2010 - 2019.
+* The relative representation of Radial Velocity declined although it remained an important discovery method.
+
+These patterns describe the distribution of the records in the analyzed catalogue and should not be interpreted as a complete measure of worldwide discovery activity.
+
+
 
 
 
