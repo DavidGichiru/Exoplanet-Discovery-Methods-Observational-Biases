@@ -16,7 +16,7 @@ The objective is to identify patterns within the catalogue while considering how
             DATASET:
 The dataset was obtained from the NASA Exoplanet Archive.
 The analysis uses a catalogue snapshot containing 4,575 planet records, with recorded discovery years ranging from 1989 to 2021.
-# note that the NASA exoplanet archive is constantly updated. The results in this project corresponds to the downloaded dataset snapshot, not the current catalogue.
+NOTE: The NASA exoplanet archive is constantly updated. The results in this project corresponds to the downloaded dataset snapshot, not the current catalogue.
 
             DATA PREPARATION AND CLEANING:
 The data was prepared for analysis using Python, Pandas and SQLite.
@@ -28,7 +28,7 @@ Preparations included:
 * Reviewing categorical variables; discovery methods and facilities to make sure they don't hold invalid values such numbers and negatives.
 Missing measurements were retained rather than automatically imputing them. Their availability was considered when interpreting comparisons involving planetary mass, orbital periods and host-star properties.
 
-# Important data considerations:
+Important data considerations:
  - missing measurements are not necessarily random and may reflect differences in observational methods or reporting practices.
  - Discovery year represents the recorded catalogue discovery year, which does not always correspond to the original observation date.
  - some variables describe the wider planetary system rather than an individual planet.
