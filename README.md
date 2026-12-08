@@ -115,7 +115,7 @@ Key Findings:
 
 These percentages describe records with available mass measurements, not the complete population of planets discovered through each methods. Differences in measurement availability may influence the observed distributions.
 
-![planet mass-range distribution](mass-range_distribution.png)
+![planet mass-range distribution](images/mass-range_distribution.png)
 
 
 Research Question 5: Is host star brightness or distance associated with discovery methods?
