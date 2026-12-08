@@ -37,6 +37,7 @@ Important data considerations:
 
              RESEARCH QUESTIONS AND ANALYTICAL APPROACH:
    
+   
 Research Question 1: How has the distribution of exoplanet discovery methods changed over time?
 
 Approach:
@@ -53,6 +54,9 @@ Key Findings:
 
 These patterns describe the distribution of the records in the analyzed catalogue and should not be interpreted as a complete measure of worldwide discovery activity.
 
+![Discovery methods over time](images/annual_representation.png)
+
+
 Research Question 2: Which discovery facilities contributed the most to the exoplanet catalogue?
 
 Approach:
@@ -67,6 +71,12 @@ Key Findings:
 * Discovery method composition varied across facilities. For instance Kepler and K2 were overwhelmingly associated with Transit, while W. M. Keck Observatory was records were mostly associated with Radial Velocity.
 
 The findings indicate a concentration of catalogue records among a relatively small number of facilities.
+
+![discovery facility contribution](images/facility_contribution.png)
+
+
+![discovery method composition](images/method_composition.png)
+
 
 Research Question 3: Do Orbital Period distributions differ across discovery methods?
 
@@ -83,6 +93,9 @@ Key Findings:
 
 The differences suggest that the orbital period distributions represented in the catalogue vary across discovery methods.
 These patterns may reflect differences in detection sensitivity and observational constraints.
+
+![orbital periods distributions](images/orbital_period_distributions.png)
+
 
 Research Question 4: How do planetary mass distributions vary across discovery methods?
 
@@ -102,6 +115,9 @@ Key Findings:
 
 These percentages describe records with available mass measurements, not the complete population of planets discovered through each methods. Differences in measurement availability may influence the observed distributions.
 
+![planet mass-range distribution](mass-range_distributions.png)
+
+
 Research Question 5: Is host star brightness or distance associated with discovery methods?
 
 Approach:
@@ -118,6 +134,11 @@ Key Findings:
 
 The catalogue therefore represents Radial Velocity discoveries as generally closer and brighter, while Transit discoveries are represented at greater distances and fainter apparent magnitudes.
 These patterns however, should not be treated as definitive limits on the capabilities of individual discovery methods. Apparent brightness also depends on intrinsic stellar luminosity and distance.
+
+![host star brightness distribution](images/brightness_distribution.png)
+
+![distance from the sun distribution](images/distance_distribution.png)
+
 
             TOOLS AND METHODS:
 
