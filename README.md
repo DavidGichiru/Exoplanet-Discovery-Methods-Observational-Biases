@@ -1,4 +1,5 @@
 PROJECT TITLE: EXOPLANET DISCOVERY METHODS AND OBSERVATIONAL BIASES.
+
             OVERVIEW:
 The project investigates patterns in the NASA Exoplanet Archive catalogue, focusing on how exoplanet discovery methods are represented across different discovery facilities, orbital characteristics, planetary masses and host star properties.
 The analysis explores how discovery methods have changed over time; whether discoveries are concentrated among a small number of facilities, and how the distributions of selected planetary and stellar characteristics differ across discovery methods.
