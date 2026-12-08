@@ -16,6 +16,7 @@ The objective is to identify patterns within the catalogue while considering how
             DATASET:
 The dataset was obtained from the NASA Exoplanet Archive.
 The analysis uses a catalogue snapshot containing 4,575 planet records, with recorded discovery years ranging from 1989 to 2021.
+
 NOTE: The NASA exoplanet archive is constantly updated. The results in this project corresponds to the downloaded dataset snapshot, not the current catalogue.
 
             DATA PREPARATION AND CLEANING:
